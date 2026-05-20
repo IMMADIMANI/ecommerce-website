@@ -4,12 +4,12 @@ app = Flask(__name__)
 app.secret_key = "ecommerce123"
 
 products = [
-    {"id": 1, "name": "Wireless Headphones", "price": 999, "image": "headphones.jpg", "description": "High quality wireless headphones with noise cancellation and 20hr battery life."},
-    {"id": 2, "name": "Smart Watch", "price": 1499, "image": "watch.jpg", "description": "Feature packed smart watch with health tracking and notification support."},
-    {"id": 3, "name": "Laptop Bag", "price": 499, "image": "bag.jpg", "description": "Stylish and durable laptop bag fits upto 15 inch laptops."},
-    {"id": 4, "name": "Bluetooth Speaker", "price": 799, "image": "speaker.jpg", "description": "Portable bluetooth speaker with 360 degree sound and 10hr battery."},
-    {"id": 5, "name": "Phone Stand", "price": 299, "image": "stand.jpg", "description": "Adjustable phone stand for desk use, compatible with all phones."},
-    {"id": 6, "name": "USB Hub", "price": 599, "image": "hub.jpg", "description": "7 port USB hub with fast charging support and compact design."},
+    {"id": 1, "name": "Wireless Headphones", "price": 999, "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300", "description": "High quality wireless headphones with noise cancellation and 20hr battery life."},
+    {"id": 2, "name": "Smart Watch", "price": 1499, "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300", "description": "Feature packed smart watch with health tracking and notification support."},
+    {"id": 3, "name": "Laptop Bag", "price": 499, "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300", "description": "Stylish and durable laptop bag fits upto 15 inch laptops."},
+    {"id": 4, "name": "Bluetooth Speaker", "price": 799, "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300", "description": "Portable bluetooth speaker with 360 degree sound and 10hr battery."},
+    {"id": 5, "name": "Phone Stand", "price": 299, "image": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=300", "description": "Adjustable phone stand for desk use, compatible with all phones."},
+    {"id": 6, "name": "USB Hub", "price": 599, "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=300", "description": "7 port USB hub with fast charging support and compact design."},
 ]
 
 @app.route("/")
